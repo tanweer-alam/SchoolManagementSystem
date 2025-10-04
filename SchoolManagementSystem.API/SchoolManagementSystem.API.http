@@ -1,6 +1,6 @@
 @SchoolManagementSystem.API_HostAddress = http://localhost:5226
 
-GET {{SchoolManagementSystem.API_HostAddress}}/weatherforecast/
+GET {{SchoolManagementSystem.API_HostAddress}}/subject/
 Accept: application/json
 
 ###
