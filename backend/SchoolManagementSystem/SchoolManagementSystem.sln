@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36518.9 d17.14
+VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolManagementSystem.API", "SchoolManagementSystem.API\SchoolManagementSystem.API.csproj", "{D84FE9D3-B37B-4909-984F-60BB3466072F}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolManagementSystem.Application", "SchoolManagementSystem.Application\SchoolManagementSystem.Application.csproj", "{586B4E44-2E4A-4846-A0BF-35DA18E1AE18}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolManagementSystem.Infrastructure", "SchoolManagementSystem.Infrastructure\SchoolManagementSystem.Infrastructure.csproj", "{3217D788-99F8-458B-B3CB-0C11CC96BB68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolManagementSystem.Tests", "SchoolManagementSystem.Tests\SchoolManagementSystem.Tests.csproj", "{A2BD9FD8-2823-413F-9E72-9525E862F5D5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{3217D788-99F8-458B-B3CB-0C11CC96BB68}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3217D788-99F8-458B-B3CB-0C11CC96BB68}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3217D788-99F8-458B-B3CB-0C11CC96BB68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2BD9FD8-2823-413F-9E72-9525E862F5D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2BD9FD8-2823-413F-9E72-9525E862F5D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2BD9FD8-2823-413F-9E72-9525E862F5D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2BD9FD8-2823-413F-9E72-9525E862F5D5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
