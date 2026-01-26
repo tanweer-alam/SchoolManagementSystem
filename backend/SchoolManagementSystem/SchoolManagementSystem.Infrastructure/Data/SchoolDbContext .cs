@@ -16,5 +16,6 @@ namespace SchoolManagementSystem.Infrastructure.Data
 
         public DbSet<Subject> Subject { get; set; }
         public DbSet<Class> Class { get; set; }
+        public DbSet<Student> Students { get; set; }
     }
 }
