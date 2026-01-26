@@ -20,36 +20,36 @@ namespace SchoolManagementSystem.Infrastructure.Repositories
 
         public async Task<IEnumerable<Subject>> GetAllSubjectsAsync()
         {
-            return await _context.Subject.ToListAsync();
+            return await _context.Subjects.ToListAsync();
         }
 
         public async Task<Subject?> GetSubjectByIdAsync(int subjectId)
         {
-            return await _context.Subject.FindAsync(subjectId);
+            return await _context.Subjects.FindAsync(subjectId);
         }
         public async Task<Subject> AddSubjectAsync(Subject newSubject)
         {
-            _context.Subject.Add(newSubject);
+            _context.Subjects.Add(newSubject);
             await _context.SaveChangesAsync();
             return newSubject;
         }
 
         public async Task<bool> DeleteSubjectAsync(int subjectId)
         {
-            var subject = await _context.Subject.FindAsync(subjectId);
+            var subject = await _context.Subjects.FindAsync(subjectId);
 
             if (subject == null)
             {
                 return false;
             }
-            _context.Subject.Remove(subject);
+            _context.Subjects.Remove(subject);
             await _context.SaveChangesAsync();
             return true;
         }
 
         public async Task<Subject> UpdateSubjectAsync(Subject updatedSubject)
         {
-            var existingSubject = await _context.Subject.FindAsync(updatedSubject.SubjectId);
+            var existingSubject = await _context.Subjects.FindAsync(updatedSubject.SubjectId);
             if (existingSubject == null)
                 throw new KeyNotFoundException($"Subject with ID {updatedSubject.SubjectId} not found.");
 
